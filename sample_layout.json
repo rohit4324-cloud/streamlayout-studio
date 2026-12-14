@@ -1,0 +1,89 @@
+{
+  "schema": "streamlayout/1",
+  "createdAt": "2026-11-20T15:00:00.000Z",
+  "source": {
+    "platform": "twitch",
+    "url": "https://www.twitch.tv/darealboeshi",
+    "videoId": "v2933399801",
+    "title": "GTA 6 Leaked Gameplay Stream",
+    "channel": "@darealboeshi",
+    "isLive": false,
+    "frame": { "width": 1920, "height": 1080 }
+  },
+  "output": {
+    "ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "layout": {
+    "mode": "split",
+    "streamerSlot": "top",
+    "splitPct": 35,
+    "splitY_px": 672,
+    "padding": 14,
+    "cornerRadius": 28,
+    "background": {
+      "mode": "blur",
+      "color1": "#12002b",
+      "color2": "#001a2b"
+    }
+  },
+  "roles": {
+    "streamer": "top",
+    "game": "bottom"
+  },
+  "regions": {
+    "top": {
+      "role": "streamer",
+      "normalized": { "x": 0.005, "y": 0.14, "w": 0.21, "h": 0.22 },
+      "source_px": { "x": 10, "y": 152, "w": 412, "h": 242 },
+      "output_px": { "x": 14, "y": 14, "w": 1052, "h": 650 }
+    },
+    "bottom": {
+      "role": "game",
+      "normalized": { "x": 0, "y": 0, "w": 1, "h": 1 },
+      "source_px": { "x": 0, "y": 0, "w": 1920, "h": 1080 },
+      "output_px": { "x": 14, "y": 680, "w": 1052, "h": 1226 }
+    }
+  },
+  "overlay": {
+    "enabled": false
+  },
+  "title": {
+    "enabled": true,
+    "text": "BOESHI IN GTA 6",
+    "style": "banner",
+    "font": "Arial Black",
+    "size": 58,
+    "color": "#ffffff",
+    "color2": "#ff2bd6",
+    "barColor": "#9147ff",
+    "position": "top",
+    "centerY": 0.05
+  },
+  "captions": {
+    "enabled": true,
+    "style": "pop",
+    "styleName": "1 word · Pop",
+    "timing": { "mode": "word-by-word", "syncOffsetMs": 0, "minWordMs": 260, "source": "youtube" },
+    "wordsOnScreen": 1,
+    "font": "Impact",
+    "size": 92,
+    "uppercase": true,
+    "colors": { "text": "#ffffff", "activeWord": "#ffe600", "outline": "#000000" },
+    "position": "between",
+    "centerY": 0.38,
+    "maxWidth": 0.9
+  },
+  "neon": {
+    "enabled": true,
+    "around": "streamer",
+    "style": "spin",
+    "color": "#ff2bd6",
+    "color2": "#00e5ff",
+    "thickness": 8,
+    "glow": 38,
+    "speed": 1
+  }
+}

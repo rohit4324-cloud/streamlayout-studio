@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 320px;
+      margin: 0;
+      padding: 16px;
+      background: #0e0d15;
+      color: #f1f0f7;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 13px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #232233;
+    }
+    .logo-badge {
+      width: 32px;
+      height: 32px;
+      background: linear-gradient(135deg, #00f0ff 0%, #a855f7 100%);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      box-shadow: 0 0 12px rgba(0, 240, 255, 0.4);
+    }
+    .title-group {
+      display: flex;
+      flex-direction: column;
+    }
+    .title {
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 0.2px;
+    }
+    .subtitle {
+      font-size: 11px;
+      color: #8c8aa6;
+    }
+    .btn-launch {
+      width: 100%;
+      padding: 11px 14px;
+      border: none;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #9147ff 0%, #00e5ff 100%);
+      color: #ffffff;
+      box-shadow: 0 4px 16px rgba(145, 71, 255, 0.35);
+      transition: all 0.2s;
+    }
+    .btn-launch:hover {
+      filter: brightness(1.12);
+      transform: translateY(-1px);
+    }
+    .hotkey-pill {
+      margin-top: 10px;
+      background: #181724;
+      border: 1px solid #2f2d42;
+      border-radius: 6px;
+      padding: 6px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      color: #9a98b3;
+    }
+    .kbd {
+      background: #2b283d;
+      color: #fff;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: monospace;
+      font-weight: 600;
+      border: 1px solid #413d5c;
+    }
+    .presets-box {
+      margin-top: 12px;
+      background: #151421;
+      border: 1px solid #28263b;
+      border-radius: 8px;
+      padding: 10px;
+    }
+    .presets-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: #b9b6d6;
+      margin-bottom: 6px;
+    }
+    .preset-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 11px;
+      color: #cfcde8;
+    }
+    .preset-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .features {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 11px;
+      color: #cfcde8;
+    }
+    .feat-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .dot-pink { background: #ff2bd6; box-shadow: 0 0 6px #ff2bd6; }
+    .dot-cyan { background: #00e5ff; box-shadow: 0 0 6px #00e5ff; }
+    .dot-gold { background: #ffe600; box-shadow: 0 0 6px #ffe600; }
+    .status {
+      margin-top: 10px;
+      font-size: 11px;
+      text-align: center;
+      color: #7dffa8;
+      min-height: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo-badge">🎬</div>
+    <div class="title-group">
+      <span class="title">StreamLayout Studio</span>
+      <span class="subtitle">YouTube & Twitch Clipper Companion</span>
+    </div>
+  </div>
+
+  <button class="btn-launch" id="btn-launch">
+    <span>🎯</span>
+    <span>Open Layout Studio</span>
+  </button>
+
+  <div class="hotkey-pill">
+    <span>Quick toggle on stream:</span>
+    <span class="kbd">Alt + L</span>
+  </div>
+
+  <div class="presets-box">
+    <div class="presets-title">⚡ 1-Click Layout Presets Ready:</div>
+    <div class="preset-list">
+      <div class="preset-row"><span>⬆️</span> <b>Streamer Top</b> (Standard Shorts 35/65)</div>
+      <div class="preset-row"><span>⬇️</span> <b>Streamer Bottom</b> (Reaction 65/35)</div>
+      <div class="preset-row"><span>⚖️</span> <b>50 / 50 Equal Split</b></div>
+      <div class="preset-row"><span>🔲</span> <b>Floating PiP Cam</b> (Full Game + Cam)</div>
+      <div class="preset-row"><span>🎬</span> <b>Cinema Fullscreen Game</b></div>
+    </div>
+  </div>
+
+  <div class="features">
+    <div class="feat-item">
+      <div class="dot dot-pink"></div>
+      <span><b>Pink box:</b> Streamer Facecam (Top or Bottom)</span>
+    </div>
+    <div class="feat-item">
+      <div class="dot dot-cyan"></div>
+      <span><b>Cyan box:</b> Main Gameplay crop</span>
+    </div>
+    <div class="feat-item">
+      <div class="dot dot-gold"></div>
+      <span><b>Captions:</b> 1-word millisecond pop & karaoke</span>
+    </div>
+  </div>
+
+  <div class="status" id="status-text"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
